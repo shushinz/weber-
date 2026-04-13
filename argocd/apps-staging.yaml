@@ -1,0 +1,11 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: telemetry
+spec:
+  source:
+    repoURL: https://example.com/repo
+    path: helm/charts/telemetry-ingestor
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: default
